@@ -1,0 +1,20 @@
+{
+  "name": "advent-of-code-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advent of Code 2026 solutions in TypeScript",
+  "type": "module",
+  "scripts": {
+    "day": "tsx scripts/run.ts",
+    "new": "tsx scripts/new.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
