@@ -1,8 +1,8 @@
-/** Split input into lines. */
-export const lines = (input: string) => input.split("\n");
+/** Split input into lines. Handles Windows (\r\n) and Unix (\n) line endings. */
+export const lines = (input: string) => input.split(/\r?\n/);
 
-/** Split input into blank-line-separated blocks. */
-export const blocks = (input: string) => input.split("\n\n");
+/** Split input into blank-line-separated blocks. Handles Windows and Unix line endings. */
+export const blocks = (input: string) => input.split(/\r?\n\r?\n/);
 
 /** Every integer (including negatives) found in a string. */
 export const ints = (s: string) => (s.match(/-?\d+/g) ?? []).map(Number);
